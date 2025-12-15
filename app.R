@@ -76,8 +76,8 @@ ui <- fluidPage(
   tags$head(
     tags$style(HTML("
       body {
-        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
-        color: white;
+        background: linear-gradient(135deg, #8B4513 0%, #A0522D 25%, #CD5C5C 50%, #8B0000 100%);
+        color: #FFEFD5;
       }
       .main-title {
         text-align: center;
@@ -88,20 +88,20 @@ ui <- fluidPage(
         animation: glow 2s ease-in-out infinite alternate;
       }
       @keyframes glow {
-        from { text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ff0000, 0 0 20px #ff0000; }
-        to { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ff0000, 0 0 40px #ff0000; }
+        from { text-shadow: 0 0 5px #FFD700, 0 0 10px #FFD700, 0 0 15px #FF6347, 0 0 20px #FF4500; }
+        to { text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700, 0 0 30px #FF6347, 0 0 40px #FF4500; }
       }
       .challenge-card {
-        background: rgba(255, 255, 255, 0.95);
+        background: rgba(255, 248, 220, 0.95);
         border-radius: 15px;
         padding: 25px;
         margin: 20px 0;
-        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
-        color: #333;
+        box-shadow: 0 8px 16px rgba(139, 69, 19, 0.4);
+        color: #3E2723;
       }
       .question-title {
         font-size: 1.8em;
-        color: #c41e3a;
+        color: #8B0000;
         margin-bottom: 15px;
         font-weight: bold;
       }
@@ -111,15 +111,15 @@ ui <- fluidPage(
         line-height: 1.6;
       }
       .hint-box {
-        background: #fff3cd;
-        border-left: 4px solid #ffc107;
+        background: #FFE4B5;
+        border-left: 4px solid #D2691E;
         padding: 10px;
         margin: 10px 0;
         border-radius: 5px;
       }
       .answer-box {
-        background: #d4edda;
-        border-left: 4px solid #28a745;
+        background: #F0E68C;
+        border-left: 4px solid #B8860B;
         padding: 15px;
         margin: 10px 0;
         border-radius: 5px;
@@ -128,8 +128,8 @@ ui <- fluidPage(
       }
       .points-badge {
         display: inline-block;
-        background: #ffd700;
-        color: #333;
+        background: #FFD700;
+        color: #8B4513;
         padding: 5px 15px;
         border-radius: 20px;
         font-weight: bold;
@@ -139,13 +139,13 @@ ui <- fluidPage(
         position: fixed;
         top: 20px;
         right: 20px;
-        background: rgba(255, 255, 255, 0.95);
+        background: rgba(255, 228, 181, 0.95);
         padding: 15px 25px;
         border-radius: 10px;
-        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        box-shadow: 0 4px 8px rgba(139, 69, 19, 0.4);
         font-size: 1.5em;
         font-weight: bold;
-        color: #c41e3a;
+        color: #8B0000;
         z-index: 1000;
       }
       .snow {
@@ -159,7 +159,7 @@ ui <- fluidPage(
         font-size: 1.1em;
       }
       .sidebar {
-        background: rgba(255, 255, 255, 0.95);
+        background: rgba(255, 248, 220, 0.95);
         border-radius: 10px;
         padding: 20px;
         margin-top: 20px;
@@ -176,10 +176,10 @@ ui <- fluidPage(
   fluidRow(
     column(3,
            div(class = "sidebar",
-               h3("🎯 Challenges", style = "color: #c41e3a;"),
+               h3("🎯 Challenges", style = "color: #8B0000;"),
                uiOutput("challengeList"),
                hr(),
-               h4("📊 Progress", style = "color: #2a5298;"),
+               h4("📊 Progress", style = "color: #8B4513;"),
                textOutput("progressText"),
                br(),
                actionButton("resetBtn", "🔄 Reset Progress", 
